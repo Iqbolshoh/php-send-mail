@@ -12,7 +12,7 @@ if (empty($_SESSION['csrf_token'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Send Mail</title>
+    <title>PHP Send Mail</title>
     <link rel="icon" href="https://iqbolshoh.uz/favicon.ico" type="image/x-icon">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
@@ -25,7 +25,7 @@ if (empty($_SESSION['csrf_token'])) {
                 <div class="card shadow p-4">
                     <div class="text-center">
                         <a href="https://iqbolshoh.uz" target="_blank">
-                            <img src="./src/images/logo.svg" alt="Logo" style="width: 120px;">
+                            <img src="./src/images/logo.svg" alt="PHP Send Mail logo" style="width: 120px;">
                         </a>
                     </div>
                     <h3 class="text-center">📧 Send Email</h3>
