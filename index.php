@@ -18,7 +18,7 @@ if (empty($_SESSION['csrf_token'])) {
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
 </head>
 
-<body class="bg-light d-flex align-items-center justify-content-center vh-100">
+<body class="bg-light d-flex align-items-center justify-content-center min-vh-100 py-4">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-6">
