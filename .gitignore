@@ -1,0 +1,6 @@
+/vendor/
+/config.local.php
+.env
+.DS_Store
+.idea/
+.vscode/

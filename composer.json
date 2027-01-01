@@ -1,0 +1,19 @@
+{
+    "name": "iqbolshoh/php-send-mail",
+    "description": "A small PHP + PHPMailer web form that sends e-mails through an SMTP server.",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Iqbolshoh Ilhomjonov",
+            "homepage": "https://iqbolshoh.uz"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "phpmailer/phpmailer": "^7.5.1"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
